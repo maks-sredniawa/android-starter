@@ -124,13 +124,13 @@ Console matches. A new permission, foreground service or data type is a Console 
 - [ ] **Turn on the weekly CI run once the app is live on Play.** Add under `on:` in
       `.github/workflows/ci.yml`:
 
-      ```yaml
-        schedule:
-          - cron: '47 1 * * 0'
-      ```
+  ```yaml
+    schedule:
+      - cron: '47 1 * * 0'
+  ```
 
-      Until then edge-to-edge runs only from the Run workflow button. GitHub's `schedule` is
-      best-effort and can drop a run, so a week with no run is not a green week.
+  Until then edge-to-edge runs only from the Run workflow button. GitHub's `schedule` is
+  best-effort and can drop a run, so a week with no run is not a green week.
 - [ ] **The production-access application is in, with its answers recorded verbatim** in
       [`play-app-content.md`](play-app-content.md). Until it is granted the production track does not
       exist. The app this template was extracted from waited one day; that is one datapoint, not a
